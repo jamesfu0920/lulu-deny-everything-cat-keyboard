@@ -15,7 +15,7 @@ pip install Pillow
 python3 main.py
 ```
 
-This writes `/output/image.png` (or `./output/image.png` when `/output` is not writable).
+This writes `/output/entry.png` (or `./output/entry.png` when `/output` is not writable), plus an `image.png` copy beside it. If Pillow is unavailable in the runtime, it falls back to the committed `preview.png` this same program rendered.
 
 ---
 
